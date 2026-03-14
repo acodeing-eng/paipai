@@ -90,7 +90,7 @@ class Settings(BaseSettings):
     EXPIRE_ON_COMMIT: bool = False  # 是否在提交时过期
 
     # MySQL/PostgreSQL数据库连接
-    DATABASE_TYPE: Literal["mysql", "postgres", "sqlite"] = "mysql"
+    DATABASE_TYPE: Literal["mysql", "postgres", "sqlite"] = "sqlite"#"mysql"
     DATABASE_HOST: str = "localhost"
     DATABASE_PORT: int = 3306
     DATABASE_USER: str = "root"
@@ -100,7 +100,7 @@ class Settings(BaseSettings):
     # ================================================= #
     # ******************** Redis配置 ******************* #
     # ================================================= #
-    REDIS_ENABLE: bool = True  # 是否启用Redis
+    REDIS_ENABLE: bool = False#True  # 是否启用Redis
     REDIS_HOST: str = "localhost"
     REDIS_PORT: int = 6379
     REDIS_DB_NAME: int = 1
